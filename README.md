@@ -3,7 +3,7 @@
 
 # Étape 1 : Création du bucket
 
-<img scr="screeshots/create_buckets.png" alt="mini-projet-storage">
+<img src="screeshots/create_buckets.png" alt="mini-projet-storage">
 
 # Étape 2 : Organisation des objets
 
@@ -13,43 +13,43 @@
 - produits/
 - documents/
 
-<img scr="screeshots/objects.png" alt="objets">
+<img src="screeshots/objects.png" alt="objets">
 
 # Étape 3 : afficher les fichiers
 
 - ventes/ventes.csv
-<img scr="screeshots/ventes_obj.png" alt="ventes">
+<img src="screeshots/ventes_obj.png" alt="ventes">
 - clients/clients.csv
-<img scr="screeshots/client_obj.png" alt="clients">
+<img src="screeshots/client_obj.png" alt="clients">
 - logs/log.txt
-<img scr="screeshots/log_obj.png" alt="log">
+<img src="screeshots/log_obj.png" alt="log">
 - produits/produits.csv
-<img scr="screeshots/produit_obj.png" alt="produits">
+<img src="screeshots/produit_obj.png" alt="produits">
 - documents/document.pdf
-<img scr="screeshots/documents_obj.png" alt="document">
+<img src="screeshots/documents_obj.png" alt="document">
 
 # Étape 4 : Lister les objets api
 
-<img scr="screeshots/postman_liste.png" alt="liste buckets">
+<img src="screeshots/postman_liste.png" alt="liste buckets">
 
 
 # Étape 5 : Télécharger un objet 
 
-<img scr="/screeshots/postman_upload_obj.png" alt="">
+<img src="/screeshots/postman_upload_obj.png" alt="">
 
 # Étape 6 : Consulter les métadonnées 
 
-<img scr="screeshots/postman_metdonne.png" alt="">
+<img src="screeshots/postman_metdonne.png" alt="">
 
 
 # Étape 7 : Supprimer un objet 
 
-<img scr="screeshots/delete_obj.png" alt="">
+<img src="screeshots/delete_obj.png" alt="">
 
 
 # Étape 8 : Vérification dans MinIO
 
-<img scr="screeshots/verify_delete.png" alt="">
+<img src="screeshots/verify_delete.png" alt="">
 
 ## la différence entre HDFS et MinIO ?
 
