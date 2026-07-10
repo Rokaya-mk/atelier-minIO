@@ -35,7 +35,7 @@
 
 # Étape 5 : Télécharger un objet 
 
-<img scr="screeshots/postman_upload_obj.png" alt="">
+<img scr="/screeshots/postman_upload_obj.png" alt="">
 
 # Étape 6 : Consulter les métadonnées 
 
